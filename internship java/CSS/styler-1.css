@@ -1,0 +1,68 @@
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#nav{
+    height: 60px;
+    background-color: #0f1111;
+}
+
+#nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 200px;
+
+}
+
+#nav a#logo{
+    color: orange;
+    font-size: 25px;
+}
+
+button{
+    background-color:#f08804;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #333;
+    padding: 15px 30px;
+}
+.content{
+    min-height: 300px;
+    display: flex;
+    align-content: center;
+    padding: 30px;
+    
+}
+.box{
+     height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    align-content: center;
+
+
+}
+
+.box1{
+    background-color: rgba(255, 0, 0, 0.5);
+
+}
+
+.box2{
+    background-color: rgba(0, 255, 0, 0.5);
+
+}
+.box3{
+     background-color: rgba(0, 0, 255, 0.5);
+}
+
