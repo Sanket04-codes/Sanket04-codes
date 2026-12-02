@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there, I'm Sanket Pawar! 👋
 
-<!--
-**Sanket04-codes/Sanket04-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Aspiring Full Stack Web Developer
 
-Here are some ideas to get you started:
+🎓 Computer Engineering Student  
+💻 Interested in Web Development & Software Development  
+🚀 Building ideas into real-world applications  
+🌱 Always learning and improving my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Skills & Technologies
+
+- HTML
+- Web Development
+- Programming & Problem Solving
+- Software Development
+
+---
+
+### 🎯 My Goals
+
+- Improve my programming skills.
+- Learn Full Stack Web Development.
+- Build real-world projects.
+- Contribute to Open Source.
+
+---
+
+### 📊 GitHub Stats
+
+![Sanket's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sanketpawar04&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanketpawar04&layout=compact&theme=tokyonight)
+
+---
+
+### 🤝 Connect With Me
+
+- **GitHub:** [@sanketpawar04](https://github.com/sanketpawar04)
+
+---
+
+⭐ *"Code, Learn, Build, and Repeat!"*
